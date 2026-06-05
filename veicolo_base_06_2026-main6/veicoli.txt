@@ -1,0 +1,6 @@
+Auto(super=Veicolo(id=1, tipoVeicolo=AUTO, numeroRuote=4, alimentazione=benzina, categoria=strada, colore=bianco, marca=fiat, annoProduzione=2025, modello=500), targa=el234gx, cilindrata=1200, numeroPorte=4)
+-----------------------------------
+Moto(super=Veicolo(id=3, tipoVeicolo=MOTO, numeroRuote=2, alimentazione=benzina, categoria=strada, colore=nero, marca=Yamaha, annoProduzione=2025, modello=r1), targa=EL22239, cilindrata=900)
+-----------------------------------
+Bici(super=Veicolo(id=4, tipoVeicolo=BICI, numeroRuote=2, alimentazione=UMANO, categoria=strada, colore=nero, marca=Bianchi, annoProduzione=2025, modello=Grizl5), elettrica=false, numeroMarce=10)
+-----------------------------------
